@@ -16,6 +16,8 @@ alias applied='/home/edna/data/code/scripts/applied'
 alias cinit='/home/edna/data/code/scripts/cinit'
 alias crun='/home/edna/data/code/scripts/crun'
 alias sortfiles='/home/edna/data/code/scripts/sortfiles'
+# move to working directory
+alias wd='cd ~/utajima/japanese/'
 
 PS1='[\u@\h \W]\$ '
 . "$HOME/.cargo/env"

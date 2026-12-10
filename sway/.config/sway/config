@@ -81,9 +81,9 @@ output * bg /home/edna/walls/current.jpg center
     bindsym $mod+z exec zen-browser
     bindsym $mod+Prior exec zen-browser
 
-    # Yazi
-    bindsym $mod+y exec $term -e yazi
-    bindsym $mod+home exec $term -e yazi
+    # # Yazi
+    # bindsym $mod+y exec $term -e yazi
+    # bindsym $mod+home exec $term -e yazi
 
     # Signal
     bindsym $mod+s exec signal-desktop
@@ -92,9 +92,9 @@ output * bg /home/edna/walls/current.jpg center
     # Swaylock
     bindsym $mod+Alt+Space exec swaylock
 
-    # Emacs
-    bindsym $mod+d exec $term -e emacs
-    bindsym $mod+Next exec $term -e emacs
+    # Yazi
+    bindsym $mod+d exec $term -e yazi
+    bindsym $mod+Next exec $term -e yazi
 
     # Neovim
     bindsym $mod+n exec $term -e nvim
