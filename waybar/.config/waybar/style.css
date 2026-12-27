@@ -1,8 +1,10 @@
+* { all: initial; }
 * {
   /* font-family: "JetBrains Mono", "Noto Sans Mono", monospace; */
   font-family: "Noto Sans Mono", monospace;
-  font-size: 18px;
+  font-size: 22px;
   border: none;
+  background: GRAY;
   border-radius: 0;
   min-height: 0;
   font-weight: 600;

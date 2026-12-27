@@ -92,9 +92,9 @@ output * bg /home/edna/walls/current.jpg center
     # Swaylock
     bindsym $mod+Alt+Space exec swaylock
 
-    # Yazi
-    bindsym $mod+d exec $term -e yazi
-    bindsym $mod+Next exec $term -e yazi
+    # Calendar
+    bindsym $mod+d exec $term -e evolution
+    bindsym $mod+Next exec evolution
 
     # Neovim
     bindsym $mod+n exec $term -e nvim

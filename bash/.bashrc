@@ -17,7 +17,10 @@ alias cinit='/home/edna/data/code/scripts/cinit'
 alias crun='/home/edna/data/code/scripts/crun'
 alias sortfiles='/home/edna/data/code/scripts/sortfiles'
 # move to working directory
-alias wd='cd ~/utajima/japanese/'
+alias wd='cd ~/utajima/japanese'
+
+# beg2dither development
+# alias bb='cd /home/edna/data/code/beg2dither && cargo run --release --locked'
 
 PS1='[\u@\h \W]\$ '
 . "$HOME/.cargo/env"
