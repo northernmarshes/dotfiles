@@ -1,0 +1,14 @@
+# GIMP user context
+
+(tool "gimp-paintbrush-tool")
+(paint-info "gimp-paintbrush")
+(brush "2. Hardness 100")
+(dynamics "Pressure Size")
+(mybrush "100% Opaque")
+(pattern "Pine")
+(gradient "Niestandardowe")
+(palette "Historia kolorów")
+(font "Dela Gothic One Regular")
+(tool-preset "Core Pointer")
+
+# end of user context

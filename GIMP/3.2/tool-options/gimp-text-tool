@@ -1,0 +1,10 @@
+# GIMP gimp-text-tool options
+
+(palette "Historia kolorów")
+(font "Monospace")
+(box-mode fixed)
+(outline stroke-fill)
+(outline-width 15)
+(outline-miter-limit 100)
+
+# end of gimp-text-tool options

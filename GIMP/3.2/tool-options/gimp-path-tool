@@ -1,0 +1,9 @@
+# GIMP gimp-path-tool options
+
+(brush "2. Hardness 100")
+(dynamics "Pressure Size")
+(pattern "Pine")
+(gradient "Niestandardowe")
+(palette "Historia kolorów")
+
+# end of gimp-path-tool options

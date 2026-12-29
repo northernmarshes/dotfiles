@@ -1,0 +1,8 @@
+# GIMP gimp-dodge-burn-tool options
+
+(brush "2. Hardness 100")
+(dynamics "Pressure Size")
+(palette "Historia kolorów")
+(brush-size 276)
+
+# end of gimp-dodge-burn-tool options
